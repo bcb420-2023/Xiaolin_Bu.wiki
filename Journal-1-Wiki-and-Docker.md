@@ -39,15 +39,8 @@
 
 `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:latest`
 
+* Now I have a prepared docker environment for further study
 
-
-Upon concluding this unit you should be able to ...
-
-  * Begin a structured course journal on the Student Wiki using proper wiki text;
-  * Write your own journal entries, including media images and code as required;
-  * Cross-reference journal entries with links;
-  * Link to external sources and deliverables on internal pages as appropriate;
-  * Estimate the time you need for tasks, and develop a habit of improving your time-management skills.
 
 # Results
 * Successfully completed wiki writing
