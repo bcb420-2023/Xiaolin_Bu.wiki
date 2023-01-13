@@ -54,6 +54,9 @@ Upon concluding this unit you should be able to ...
 # Conclusions
 * I am ready to start the systematic bioinformatics course
 # References
+
 [https://bcb420-2021.github.io/General_course_prep/wiki.html](https://bcb420-2021.github.io/General_course_prep/wiki.html)
+
 [https://bcb420-2022.github.io/General_course_prep/journal.html](https://bcb420-2022.github.io/General_course_prep/journal.html)
+
 [https://docs.docker.com/](https://docs.docker.com/)
