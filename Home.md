@@ -4,5 +4,5 @@ I am a student with strong interest in bioinformatics, and I am very interested 
 Email:[bxlbxlin@gmail.com](bxlbxlin@gmail.com)
 
 # Journal
-## [Journal 1 Wiki and Docker](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Journal-1-Wiki)
+## [Journal 1 Wiki and Docker](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Journal-1-Wiki-and-Docker)
 
