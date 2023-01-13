@@ -12,8 +12,21 @@
 
 ## Docker
 I have a remote server
-run the command
-sudo wget -qO- https://get.docker.com/ | bash
+Run the command
+{{{sudo wget -qO- https://get.docker.com/ | bash}}}
+
+Enter administrator password
+So docker was installed
+
+Then visit [[https://hub.docker.com/repository/docker/risserlin/bcb420-base-image|https://hub.docker.com/repository/docker/risserlin/bcb420-base-image]] and found a 1.83 GB docker image contain a lot of R packages
+
+Pull it to my remote server
+{{{docker pull risserlin/bcb420-base-image:latest}}}
+
+Run this container
+{{{docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:latest}}}
+It took a lot of time.
+
 
 Upon concluding this unit you should be able to ...
 
