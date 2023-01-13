@@ -1,4 +1,4 @@
-# Your Course Journal {#journal}
+# Journal 1 Wiki and Docker {#journal}
 (How to keep a course- or lab journal)
 
 ## Overview 
