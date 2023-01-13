@@ -1,3 +1,7 @@
+
+
+
+
 # Journal 1 Wiki and Docker {#journal}
 
 
