@@ -1,5 +1,5 @@
 # Journal 1 Wiki and Docker {#journal}
-(How to keep a course- or lab journal)
+
 
 ### Objectives:
 
@@ -9,6 +9,11 @@
   * Record the whole process on the wiki
 
 ### Outcomes:
+
+## Docker
+I have a remote server
+run the command
+sudo wget -qO- https://get.docker.com/ | bash
 
 Upon concluding this unit you should be able to ...
 
