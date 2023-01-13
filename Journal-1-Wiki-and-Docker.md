@@ -1,14 +1,12 @@
 # Journal 1 Wiki and Docker {#journal}
 (How to keep a course- or lab journal)
 
-## Overview 
-### Abstract:
-Keeping a journal is an essential task in a laboratory. To practice keeping a technical journal, you will document your activities as you are working through the material of the course. A significant part of your term grade will be given for this Course Journal. This unit introduces components and best practice for lab- and course journals and includes a wiki-source template to begin your own journal on the Student Wiki.
-
 ### Objectives:
 
-  * Introducing components and best practice of lab- and course journals
-  * Presenting sample wiki-text for Journal entries
+  * Set up my Student Wiki Page and add links to the main page
+  * Download and install docker
+  * Create a new image and container
+  * Record the whole process on the wiki
 
 ### Outcomes:
 
