@@ -33,10 +33,12 @@
 
 `docker pull risserlin/bcb420-base-image:latest`
 
+* It took a lot of time.
+
 * Run this container
 
 `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:latest`
-* It took a lot of time.
+
 
 
 Upon concluding this unit you should be able to ...
