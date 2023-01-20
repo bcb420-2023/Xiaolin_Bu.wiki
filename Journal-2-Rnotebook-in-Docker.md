@@ -60,9 +60,11 @@ docker history --no-trunc 11e0f7e3f0a8  | tac | tr -s ' ' | cut -d " " -f 5- | s
 
 # Log my progress in my journal
 
+# References
 
+[https://zhuanlan.zhihu.com/p/122380334](https://zhuanlan.zhihu.com/p/122380334)
 
-
+[https://bioconductor.org/packages/release/bioc/html/DESeq2.html](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 
 
 
