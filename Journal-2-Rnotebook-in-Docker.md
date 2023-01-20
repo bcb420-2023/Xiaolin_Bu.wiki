@@ -29,7 +29,7 @@
 
 `rownames(dat) <- paste0("gene",1:5)`
 
-## Build the required matrix
+## Build comparison matrix
 `condition <- factor(c(rep('cond',5),rep('ctrl',5)))`
 
 `table(condition)`
