@@ -6,3 +6,5 @@ Email:[bxlbxlin@gmail.com](bxlbxlin@gmail.com)
 # Journal
 ## [Journal 1 Wiki and Docker](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Journal-1-Wiki-and-Docker)
 
+
+## [Journal 2 Rnotebook in Docker](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Journal-2-Rnotebook-in-Docker)
