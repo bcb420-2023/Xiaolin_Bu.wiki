@@ -8,3 +8,5 @@ Email:[bxlbxlin@gmail.com](bxlbxlin@gmail.com)
 
 
 ## [Journal 2 Rnotebook in Docker](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Journal-2-Rnotebook-in-Docker)
+
+## [Journal Assignment-1](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Assignment-1:-Data-Set-Selection-and-Initial-Processing)
