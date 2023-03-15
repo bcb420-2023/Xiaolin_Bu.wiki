@@ -1,4 +1,4 @@
-# Assignment 2 Journal
+# Assignment 2: Differential Gene Expression and Preliminary ORA
 
 ## Objective
 
