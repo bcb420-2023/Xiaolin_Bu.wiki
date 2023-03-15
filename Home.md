@@ -13,4 +13,4 @@ Email:[bxlbxlin@gmail.com](bxlbxlin@gmail.com)
 
 ## [A2 journal entry](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/The-Human-Protein-Atlas)
 
-## [Assignment 2  Journal](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Assigment2)
+## [Assignment 2  Journal](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Assignment-2-Journal)
