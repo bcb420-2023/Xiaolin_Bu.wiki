@@ -22,9 +22,9 @@ Time Spent: 2 hours
 
 ## Results
 
-[R html report]()
+[R html report](https://github.com/bcb420-2023/Xiaolin_Bu/blob/main/GSEA/GSEA_Homework_Assignment3.Rmd)
 
-[R markdown]()
+[R markdown](https://github.com/bcb420-2023/Xiaolin_Bu/blob/main/GSEA/GSEA_Homework_Assignment3.html)
 
 ## Interpretation
 
