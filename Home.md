@@ -16,3 +16,5 @@ Email:[bxlbxlin@gmail.com](bxlbxlin@gmail.com)
 ## [Assignment 2  Journal](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Assignment-2-Journal)
 
 ## [Homework Assignment 3: GSEA](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Homework-Assginment3:-GSEA)
+
+## [Assignment 3  Journal](https://github.com/bcb420-2023/Xiaolin_Bu/wiki/Assignment-3-Journal)
