@@ -18,7 +18,7 @@ Time Spent: 5 hours
 
 **Link to R Notebook**
 
-[R Notebook Assignment 3: Data set Pathway and Network Analysis]()
+[R Notebook Assignment 3: Data set Pathway and Network Analysis](https://github.com/bcb420-2023/Xiaolin_Bu/blob/main/Assignment3/Assignment3.Rmd)
 
 In assignment 1, we have downloaded the supplementary data of the dataset [GSE224681](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224681) [[1](https://www.frontiersin.org/articles/10.3389/fimmu.2023.1000497/full)] from GEO database.
 
