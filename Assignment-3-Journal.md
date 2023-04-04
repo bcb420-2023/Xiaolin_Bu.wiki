@@ -106,7 +106,7 @@ There are 893 significantly differentially expressed genes(p.adj < 0.05). Howeve
 
 [1] LARIONOVA, Irina, et al. Tumor-associated macrophages respond to chemotherapy by detrimental transcriptional reprogramming and suppressing stabilin-1 mediated clearance of EGF. Frontiers in Immunology, 14: 543.
 
-[2] Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. doi: [[10.1186/s13059-014-0550-8](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8)](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8).
+[2] Love MI, Huber W, Anders S (2014). “Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2.” Genome Biology, 15, 550. doi: [10.1186/s13059-014-0550-8](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8).
 
 [3] Kolde R (2019). *pheatmap: Pretty Heatmaps*. R package version 1.0.12,[https://cran.r-project.org/package=pheatmap](https://cran.r-project.org/package=pheatmap).
 
